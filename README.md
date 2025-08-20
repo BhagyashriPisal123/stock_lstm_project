@@ -32,4 +32,4 @@ This project predicts stock prices using a Long Short-Term Memory (LSTM) neural 
 1. Clone the repository:  
    ```bash
    git clone https://github.com/BhagyashriPisal123/stock_lstm_project.git
-maine
+
